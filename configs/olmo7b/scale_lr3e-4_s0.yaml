@@ -1,0 +1,24 @@
+# olmo7b: GRPO, scale-space RL (group scales of the INT4 start, codes frozen).
+model: models/olmo7b_dpo
+gptq_dir: models/olmo7b_dpo_int4_rft
+arm: scales
+train_data: data/filtered_train_olmo7b_gsm8k.jsonl
+dev_data: data/gsm8k_dev.jsonl
+steps: 250
+lr: 3e-4
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 2
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.6
+vllm_sleep: true
+build_on_cpu: true
+dev_every: 50
+save_steps: 10
+seed: 0
+output_dir: runs/olmo7b/scale_lr3e-4_s0

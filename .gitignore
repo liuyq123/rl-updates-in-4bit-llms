@@ -1,0 +1,11 @@
+# downloaded and trained models, and everything the experiment scripts write besides the small result files
+models/
+runs/
+data/*.jsonl
+data/*_stats.json
+results/calib/
+results/prompts/
+__pycache__/
+*.safetensors
+*.pt
+*.bin

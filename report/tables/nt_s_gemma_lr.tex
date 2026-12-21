@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lc@{}}
+\toprule
+Gemma~3 1B, GSM8K & Held-out accuracy (\%) \\
+\midrule
+INT4 start & \HxGOneQ \\
+RL-then-GPTQ, $3\times10^{-5}$ (runs) & \HxGOnePruns \\
+scale-space RL, $5\times10^{-4}$, selected by the pilots (runs) & \HxGOnePreSruns \\
+scale-space RL, $1.5\times10^{-4}$, follow-up (runs) & \HxGOneSruns \\
+\midrule
+ & Points \\
+\midrule
+gain of the follow-up over the start & \HxGOneGainS{} \HxGOneGainSP \\
+difference from RL-then-GPTQ, $5\times10^{-4}$ & \HxGOnePreLead{} \HxGOnePreLeadW \\
+difference from RL-then-GPTQ, $1.5\times10^{-4}$ & \HxGOneLead{} \HxGOneLeadW \\
+\bottomrule
+\end{tabular}

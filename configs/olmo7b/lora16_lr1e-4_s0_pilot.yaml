@@ -1,0 +1,24 @@
+# olmo7b: GRPO, LoRA on the 16-bit model (the RL-then-GPTQ approach before GPTQ). 60-step learning-rate pilot; the selected rate continues in the same folder.
+model: models/olmo7b_dpo
+arm: bf16_lora
+lora_r: 16
+lora_alpha: 32
+train_data: data/filtered_train_olmo7b_gsm8k.jsonl
+dev_data: data/gsm8k_dev.jsonl
+steps: 60
+lr: 1e-4
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 1
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.5
+vllm_sleep: true
+dev_every: 20
+save_steps: 10
+seed: 0
+output_dir: runs/olmo7b/lora16_lr1e-4_s0

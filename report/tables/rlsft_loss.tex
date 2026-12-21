@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Cost of quantizing (16-bit minus GPTQ)} & \multicolumn{2}{c}{Accuracy difference} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Model & Before training & After GRPO & After SFT & GRPO & SFT \\
+\midrule
+Qwen2.5-1.5B (MATH) & 5.0 & 4.5 & 5.2 & +2.1 & +4.2 \\
+Qwen2.5-3B (MATH) & 2.9 & 2.5 & 2.9 & +1.1 & +2.9 \\
+OLMo~2 1B (GSM8K) & 3.4 & 2.4 & 3.7 & +1.1 & +2.7 \\
+Llama~3.2 3B (GSM8K) & 2.2 & 2.0 & 2.0 & +0.9 & +1.0 \\
+\bottomrule
+\end{tabular}

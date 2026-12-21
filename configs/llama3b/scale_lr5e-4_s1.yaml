@@ -1,0 +1,24 @@
+# llama3b: GRPO, scale-space RL (group scales of the INT4 start, codes frozen).
+model: models/llama32_3b
+gptq_dir: models/llama32_3b_int4_rft
+arm: scales
+train_data: data/filtered_train_llama3b_gsm8k.jsonl
+dev_data: data/gsm8k_dev.jsonl
+steps: 250
+lr: 5e-4
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 2
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.45
+dev_prompt_ids: true
+cuda_mem_cap: 0.90
+dev_every: 50
+save_steps: 10
+seed: 1
+output_dir: runs/llama3b/scale_lr5e-4_s1

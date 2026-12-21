@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Update (Qwen2.5-1.5B, LoRA rank 16) & Learning & Steps & Median $|\Delta W|$ & 99th percentile & Past half \\
+ & rate & & (\% of the spacing) & (\% of the spacing) & the spacing (\%) \\
+\midrule
+GRPO on MATH, over the INT4 start & $10^{-4}$ & 250 & 1.1 & 6 & 0.00003 \\
+GRPO on MATH, over the 16-bit start & $10^{-4}$ & 250 & 1.1 & 6 & 0.00003 \\
+\midrule
+SFT on MATH, over the 16-bit start & $2\times10^{-4}$ & 200 & 1.5 & 7 & 0.0002 \\
+ &  & 400 & 2.8 & 15 & 0.006 \\
+ &  & 600 & 4.3 & 24 & 0.04 \\
+ &  & 800 & 5.7 & 32 & 0.1 \\
+ &  & 1{,}000 & 6.9 & 40 & 0.4 \\
+\bottomrule
+\end{tabular}

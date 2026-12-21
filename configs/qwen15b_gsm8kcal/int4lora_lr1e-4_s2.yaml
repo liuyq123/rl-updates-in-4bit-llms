@@ -1,0 +1,24 @@
+# qwen15b, INT4 start calibrated on GSM8K (quantize.py's default): the runs behind Figure 2a and Table 1.
+model: Qwen/Qwen2.5-1.5B-Instruct
+gptq_dir: models/q15b_inst_int4
+arm: lora
+lora_r: 16
+lora_alpha: 32
+train_data: data/filtered_train_B_full.jsonl
+dev_data: data/math_l35_dev.jsonl
+steps: 250
+lr: 1e-4
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 2
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.30
+dev_every: 25
+save_steps: 10
+seed: 2
+output_dir: runs/qwen15b_gsm8kcal/int4lora_lr1e-4_s2

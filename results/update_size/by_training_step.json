@@ -1,0 +1,292 @@
+{
+ "RL INT4 LoRA, 250 steps, s0": {
+  "path": "results/main/lora_rft_lr1e-4_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0701804155749934,
+  "median_pct_of_bin": 0.8820638060569763,
+  "mean_pct_of_bin": 1.231139504957069,
+  "p99_bins": 0.05578276142477989,
+  "over_half_bin_pct": 2.3813236231992796e-05,
+  "fro": 6.198424946188855
+ },
+ "RL INT4 LoRA, 250 steps, s1": {
+  "path": "results/main/lora_rft_lr1e-4_s1/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0663980123948078,
+  "median_pct_of_bin": 0.8820638060569763,
+  "mean_pct_of_bin": 1.2408824795734088,
+  "p99_bins": 0.05695082247257233,
+  "over_half_bin_pct": 2.167615092912165e-05,
+  "fro": 6.276280011631045
+ },
+ "RL INT4 LoRA, 250 steps, s2": {
+  "path": "results/main/lora_rft_lr1e-4_s2/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.064289937850696,
+  "median_pct_of_bin": 0.8775058202445507,
+  "mean_pct_of_bin": 1.2271589284264097,
+  "p99_bins": 0.05607251077890396,
+  "over_half_bin_pct": 4.029932285414166e-05,
+  "fro": 6.195612994805564
+ },
+ "RL 16-bit LoRA, 250 steps, s0": {
+  "path": "results/main/bf16lora_lr1e-4_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0433181997968302,
+  "median_pct_of_bin": 0.8550667203962803,
+  "mean_pct_of_bin": 1.1952079064091619,
+  "p99_bins": 0.05407543107867241,
+  "over_half_bin_pct": 2.7171513136504602e-05,
+  "fro": 6.0140812469607985
+ },
+ "RL 16-bit LoRA, 250 steps, s1": {
+  "path": "results/main/bf16lora_lr1e-4_s1/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0826908517628908,
+  "median_pct_of_bin": 0.8958803489804268,
+  "mean_pct_of_bin": 1.2528854726190244,
+  "p99_bins": 0.05724664032459259,
+  "over_half_bin_pct": 2.778210893732493e-05,
+  "fro": 6.314762653731332
+ },
+ "RL 16-bit LoRA, 250 steps, s2": {
+  "path": "results/main/bf16lora_lr1e-4_s2/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0502242891840181,
+  "median_pct_of_bin": 0.8595081977546215,
+  "mean_pct_of_bin": 1.2030433445442923,
+  "p99_bins": 0.05492246150970459,
+  "over_half_bin_pct": 2.5339725734043616e-05,
+  "fro": 6.063864337977064
+ },
+ "RL INT4 LoRA GSM8K-calib start, 250 steps, s0": {
+  "path": "results/main/lora_lr1e-4_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0530667220318348,
+  "median_pct_of_bin": 0.8684603497385979,
+  "mean_pct_of_bin": 1.2202426334287748,
+  "p99_bins": 0.05607251077890396,
+  "over_half_bin_pct": 2.6560917335684275e-05,
+  "fro": 6.176771870009519
+ },
+ "RL INT4 LoRA GSM8K-calib start, 250 steps, s1": {
+  "path": "results/main/lora_lr1e-4_s1/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0728491935878992,
+  "median_pct_of_bin": 0.8866454474627972,
+  "mean_pct_of_bin": 1.241188350168257,
+  "p99_bins": 0.05636376515030861,
+  "over_half_bin_pct": 6.838672969187675e-05,
+  "fro": 6.244939916550441
+ },
+ "RL INT4 LoRA GSM8K-calib start, 250 steps, s2": {
+  "path": "results/main/lora_lr1e-4_s2/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0965877324247695,
+  "median_pct_of_bin": 0.9005337953567505,
+  "mean_pct_of_bin": 1.2674405805247815,
+  "p99_bins": 0.05844535306096077,
+  "over_half_bin_pct": 5.1595345169317726e-05,
+  "fro": 6.423397143841612
+ },
+ "SFT INT4 LoRA (first control), 1000 steps, s0": {
+  "path": "results/sft/lora_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.792344675608436,
+  "median_pct_of_bin": 6.449113041162491,
+  "mean_pct_of_bin": 8.860344659923172,
+  "p99_bins": 0.3953666090965271,
+  "over_half_bin_pct": 0.3605760541521296,
+  "fro": 44.4820255483405
+ },
+ "SFT INT4 LoRA (first control), 1000 steps, s1": {
+  "path": "results/sft/lora_s1/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.799226410078759,
+  "median_pct_of_bin": 6.41578808426857,
+  "mean_pct_of_bin": 8.833981629218064,
+  "p99_bins": 0.3933236002922058,
+  "over_half_bin_pct": 0.3500631209515056,
+  "fro": 44.32198792345072
+ },
+ "SFT INT4 LoRA (first control), 1000 steps, s2": {
+  "path": "results/sft/lora_s2/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.803470826232616,
+  "median_pct_of_bin": 6.449113041162491,
+  "mean_pct_of_bin": 8.851963976154378,
+  "p99_bins": 0.3953666090965271,
+  "over_half_bin_pct": 0.35760367379373625,
+  "fro": 44.42294997033265
+ },
+ "SFT 16-bit LoRA, 1000 steps, s0": {
+  "path": "results/sft_rl/bf16lora_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.93623428042902,
+  "median_pct_of_bin": 6.516283750534058,
+  "mean_pct_of_bin": 9.005464859554271,
+  "p99_bins": 0.40155959129333496,
+  "over_half_bin_pct": 0.3760604583630327,
+  "fro": 45.12455298470761
+ },
+ "SFT 16-bit LoRA, 1000 steps, s1": {
+  "path": "results/sft_rl/bf16lora_s1/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.92494985628493,
+  "median_pct_of_bin": 6.550130993127823,
+  "mean_pct_of_bin": 8.996559635010444,
+  "p99_bins": 0.3994845747947693,
+  "over_half_bin_pct": 0.37080811328437624,
+  "fro": 45.03236412112116
+ },
+ "SFT 16-bit LoRA, 1000 steps, s2": {
+  "path": "results/sft_rl/bf16lora_s2/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.930207133255139,
+  "median_pct_of_bin": 6.516283750534058,
+  "mean_pct_of_bin": 8.981408754668507,
+  "p99_bins": 0.3994845747947693,
+  "over_half_bin_pct": 0.37039321343771886,
+  "fro": 44.96846885075566
+ },
+ "SFT 16-bit LoRA MATH, step 200": {
+  "path": "results/sft_passes/bf16lora_s0/kept_steps/step-200",
+  "layers": 196,
+  "median_layer_avg_pct": 1.4540775325054265,
+  "median_pct_of_bin": 1.2099014595150948,
+  "mean_pct_of_bin": 1.673892637652879,
+  "p99_bins": 0.07340911775827408,
+  "over_half_bin_pct": 0.00015753371661164466,
+  "fro": 8.312034340909863
+ },
+ "SFT 16-bit LoRA MATH, step 400": {
+  "path": "results/sft_passes/bf16lora_s0/kept_steps/step-400",
+  "layers": 196,
+  "median_layer_avg_pct": 2.84065689834557,
+  "median_pct_of_bin": 2.4224231019616127,
+  "mean_pct_of_bin": 3.38871403283873,
+  "p99_bins": 0.14927944540977478,
+  "over_half_bin_pct": 0.006168544077787365,
+  "fro": 16.91675520853694
+ },
+ "SFT 16-bit LoRA MATH, step 600": {
+  "path": "results/sft_passes/bf16lora_s0/kept_steps/step-600",
+  "layers": 196,
+  "median_layer_avg_pct": 4.300697849664305,
+  "median_pct_of_bin": 3.8216419517993927,
+  "mean_pct_of_bin": 5.3219510226690465,
+  "p99_bins": 0.23550492525100708,
+  "over_half_bin_pct": 0.038724901581726444,
+  "fro": 26.603263842790078
+ },
+ "SFT 16-bit LoRA MATH, step 800": {
+  "path": "results/sft_passes/bf16lora_s0/kept_steps/step-800",
+  "layers": 196,
+  "median_layer_avg_pct": 5.692483972263884,
+  "median_pct_of_bin": 5.242035910487175,
+  "mean_pct_of_bin": 7.242932148119744,
+  "p99_bins": 0.3213660418987274,
+  "over_half_bin_pct": 0.13841229851315526,
+  "fro": 36.24552694983808
+ },
+ "SFT 16-bit LoRA MATH, step 1000": {
+  "path": "results/sft_passes/bf16lora_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 6.9386854397171005,
+  "median_pct_of_bin": 6.516283750534058,
+  "mean_pct_of_bin": 9.007800887881064,
+  "p99_bins": 0.40155959129333496,
+  "over_half_bin_pct": 0.3771464029947917,
+  "fro": 45.13557400868012
+ },
+ "SFT 16-bit LoRA GSM8K, step 100": {
+  "path": "results/sft_qwen_gsm8k/bf16lora_s0/kept_steps/step-100",
+  "layers": 196,
+  "median_layer_avg_pct": 1.0364884303939739,
+  "median_pct_of_bin": 0.8462525904178619,
+  "mean_pct_of_bin": 1.1870811512435124,
+  "p99_bins": 0.05269264429807663,
+  "over_half_bin_pct": 5.3732430472188873e-05,
+  "fro": 5.940398848122015
+ },
+ "SFT 16-bit LoRA GSM8K, step 250": {
+  "path": "results/sft_qwen_gsm8k/bf16lora_s0/kept_steps/step-250",
+  "layers": 196,
+  "median_layer_avg_pct": 1.612235144094317,
+  "median_pct_of_bin": 1.3350576162338257,
+  "mean_pct_of_bin": 1.86064197391528,
+  "p99_bins": 0.08184647560119629,
+  "over_half_bin_pct": 0.00036666277839260706,
+  "fro": 9.279689041598587
+ },
+ "SFT 16-bit LoRA GSM8K, step 500": {
+  "path": "results/sft_qwen_gsm8k/bf16lora_s0/kept_steps/step-500",
+  "layers": 196,
+  "median_layer_avg_pct": 2.4388061076098557,
+  "median_pct_of_bin": 2.052343264222145,
+  "mean_pct_of_bin": 2.8531663382903676,
+  "p99_bins": 0.12516993284225464,
+  "over_half_bin_pct": 0.003260276278480142,
+  "fro": 14.21166021910976
+ },
+ "SFT 16-bit LoRA GSM8K, step 1000": {
+  "path": "results/sft_qwen_gsm8k/bf16lora_s0/final",
+  "layers": 196,
+  "median_layer_avg_pct": 4.684727319649288,
+  "median_pct_of_bin": 4.130474850535393,
+  "mean_pct_of_bin": 5.765481320928697,
+  "p99_bins": 0.2545364499092102,
+  "over_half_bin_pct": 0.05725282056181848,
+  "fro": 28.839050248499596
+ },
+ "sft_sweep/lora_lr1e-4": {
+  "path": "results/sft_sweep/lora_lr1e-4/final",
+  "layers": 196,
+  "median_layer_avg_pct": 0.658937337646755,
+  "median_pct_of_bin": 0.5336420144885778,
+  "mean_pct_of_bin": 0.7569396750022824,
+  "p99_bins": 0.03463378921151161,
+  "over_half_bin_pct": 0.0,
+  "fro": 3.8366629424720053
+ },
+ "sft_sweep/lora_lr2e-4": {
+  "path": "results/sft_sweep/lora_lr2e-4/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.2014779034165703,
+  "median_pct_of_bin": 0.9834447875618935,
+  "mean_pct_of_bin": 1.3791613421272806,
+  "p99_bins": 0.06155310943722725,
+  "over_half_bin_pct": 3.3888066945528214e-05,
+  "fro": 6.933059406692042
+ },
+ "sft_sweep/lora_lr5e-5": {
+  "path": "results/sft_sweep/lora_lr5e-5/final",
+  "layers": 196,
+  "median_layer_avg_pct": 0.3683678194053699,
+  "median_pct_of_bin": 0.2971665933728218,
+  "mean_pct_of_bin": 0.4233830545305171,
+  "p99_bins": 0.019690195098519325,
+  "over_half_bin_pct": 0.0,
+  "fro": 2.158871550238053
+ },
+ "sweep/lora_lr1e-4": {
+  "path": "results/sweep/lora_lr1e-4/final",
+  "layers": 196,
+  "median_layer_avg_pct": 0.4993835853754866,
+  "median_pct_of_bin": 0.4055085126310587,
+  "mean_pct_of_bin": 0.5685184582309122,
+  "p99_bins": 0.025778045877814293,
+  "over_half_bin_pct": 0.0,
+  "fro": 2.862537782600512
+ },
+ "sweep/lora_lr3e-4": {
+  "path": "results/sweep/lora_lr3e-4/final",
+  "layers": 196,
+  "median_layer_avg_pct": 1.5239307991875222,
+  "median_pct_of_bin": 1.267651841044426,
+  "mean_pct_of_bin": 1.7578699855784587,
+  "p99_bins": 0.07852356135845184,
+  "over_half_bin_pct": 0.00018714761295143058,
+  "fro": 8.798814416151842
+ }
+}

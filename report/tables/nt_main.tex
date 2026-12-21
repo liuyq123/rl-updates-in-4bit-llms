@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Held-out accuracy (\%)} & \\
+\cmidrule(lr){2-4}
+Experiment & INT4 start & RL-then-GPTQ & Scale-space RL & Difference \\
+\midrule
+Qwen2.5-1.5B, MATH & \HxQOneQ & \cellcolor{maincmp}\HxQOneP\pmsd{\HxQOnePsd} & \cellcolor{maincmp}\HxQOneS\pmsd{\HxQOneSsd} & \cellcolor{maincmp}\HxQOneLead\HxQOneLeadW \\
+Qwen2.5-3B, MATH & \HxQThreeQ & \cellcolor{maincmp}\HxQThreeP\pmsd{\HxQThreePsd} & \cellcolor{maincmp}\HxQThreeS\pmsd{\HxQThreeSsd} & \cellcolor{maincmp}\HxQThreeLead\HxQThreeLeadW \\
+Qwen2.5-7B, MATH & \HxQSevenQ & \cellcolor{maincmp}\HxQSevenP\pmsd{\HxQSevenPsd} & \cellcolor{maincmp}\HxQSevenS\pmsd{\HxQSevenSsd} & \cellcolor{maincmp}\HxQSevenLead\HxQSevenLeadW \\
+Llama~3.2 1B, GSM8K$^\dagger$ & \HxLlOneQ & \cellcolor{maincmp}\HxLlOneP\pmsd{\HxLlOnePsd} & \cellcolor{maincmp}\HxLlOneS\pmsd{\HxLlOneSsd} & \cellcolor{maincmp}\HxLlOneLead\HxLlOneLeadW \\
+Llama~3.2 3B, GSM8K & \HxLlThreeQ & \cellcolor{maincmp}\HxLlThreeP\pmsd{\HxLlThreePsd} & \cellcolor{maincmp}\HxLlThreeS\pmsd{\HxLlThreeSsd} & \cellcolor{maincmp}\HxLlThreeLead\HxLlThreeLeadW \\
+OLMo~2 1B, GSM8K & \HxOlOneQ & \cellcolor{maincmp}\HxOlOneP\pmsd{\HxOlOnePsd} & \cellcolor{maincmp}\HxOlOneS\pmsd{\HxOlOneSsd} & \cellcolor{maincmp}\HxOlOneLead\HxOlOneLeadW \\
+OLMo~2 7B, GSM8K & \HxOlSevenQ & \cellcolor{maincmp}\HxOlSevenP\pmsd{\HxOlSevenPsd} & \cellcolor{maincmp}\HxOlSevenS\pmsd{\HxOlSevenSsd} & \cellcolor{maincmp}\HxOlSevenLead\HxOlSevenLeadW \\
+Gemma~3 1B, GSM8K & \HxGOneQ & \cellcolor{maincmp}\HxGOneP\pmsd{\HxGOnePsd} & \cellcolor{maincmp}\HxGOneS\pmsd{\HxGOneSsd} & \cellcolor{maincmp}\HxGOneLead\HxGOneLeadW \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Other quantizers (not counted among the eight)}} \\
+Qwen2.5-1.5B, asymmetric GPTQ & \HxQOneAsymQ & \cellcolor{maincmp}\HxQOneAsymP\pmsd{\HxQOneAsymPsd} & \cellcolor{maincmp}\HxQOneAsymS\pmsd{\HxQOneAsymSsd} & \cellcolor{maincmp}\HxQOneAsymLead\HxQOneAsymLeadW \\
+Llama~3.2 1B, asymmetric GPTQ$^\dagger$ & \HxLlOneAsymQ & \cellcolor{maincmp}\HxLlOneAsymP\pmsd{\HxLlOneAsymPsd} & \cellcolor{maincmp}\HxLlOneAsymS\pmsd{\HxLlOneAsymSsd} & \cellcolor{maincmp}\HxLlOneAsymLead\HxLlOneAsymLeadW \\
+Qwen2.5-1.5B, AWQ & \HxQOneAwqQ & \cellcolor{maincmp}\HxQOneAwqP\pmsd{\HxQOneAwqPsd} & \cellcolor{maincmp}\HxQOneAwqS\pmsd{\HxQOneAwqSsd} & \cellcolor{maincmp}\HxQOneAwqLead\HxQOneAwqLeadW \\
+\bottomrule
+\end{tabular}

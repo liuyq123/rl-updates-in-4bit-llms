@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & Qwen2.5-1.5B & Qwen2.5-3B$^\ast$ & Llama~3.2 1B$^\dagger$ & Llama~3.2 3B & OLMo~2 1B & Gemma~3 1B$^\ddagger$ \\
+\midrule
+INT4 start & 38.9 & 52.8 & 3.0 & 68.2 & 56.8 & 54.8 \\
+INT4 LoRA, kept beside the INT4 model & 42.9\pmsd{1.5} & 54.8 & 54.3\pmsd{1.3} & 79.9\pmsd{4.1} & 65.5\pmsd{0.7} & 57.1\pmsd{1.2} \\
+\quad merged into the 4-bit checkpoint and rounded & 39.4\pmsd{0.2} & 52.7 & 3.0\pmsd{0.0} & 68.9\pmsd{0.0} & 57.0\pmsd{0.2} & 54.6\pmsd{0.1} \\
+\quad merged into the 4-bit checkpoint, GPTQ re-run & 40.3\pmsd{0.3} & 53.6 & 52.9\pmsd{1.2} & 79.4\pmsd{2.9} & 63.5\pmsd{0.7} & 54.1\pmsd{1.4} \\
+\quad \textit{merged into the 16-bit model (not 4-bit)} & 46.6\pmsd{0.8} & 57.2 & 57.7\pmsd{1.9} & 82.1\pmsd{3.2} & 67.2\pmsd{0.6} & 63.0\pmsd{0.9} \\
+\quad merged into the 16-bit model, then GPTQ & 42.4\pmsd{1.1} & 54.9 & 53.6\pmsd{1.4} & 80.8\pmsd{3.3} & 65.0\pmsd{1.1} & 56.6\pmsd{1.8} \\
+\midrule
+\textit{16-bit LoRA RL model (not 4-bit)} & 46.1\pmsd{1.9} & 56.0\pmsd{1.0} & 58.6\pmsd{0.5} & 83.9\pmsd{0.4} & 68.1\pmsd{0.7} & 63.5\pmsd{2.1} \\
+RL-then-GPTQ & 41.6\pmsd{1.6} & 53.5\pmsd{0.9} & 53.7\pmsd{0.9} & 81.9\pmsd{0.6} & 65.7\pmsd{0.2} & 56.0\pmsd{2.8} \\
+Scale-space RL & 43.7\pmsd{0.2} & 54.6\pmsd{1.1} & 57.0\pmsd{0.4} & 82.8\pmsd{0.4} & 66.8\pmsd{0.8} & \HxGOneS\pmsd{\HxGOneSsd} \\
+\bottomrule
+\end{tabular}

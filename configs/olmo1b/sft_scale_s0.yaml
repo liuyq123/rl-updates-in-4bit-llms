@@ -1,0 +1,14 @@
+# olmo1b: SFT, scale-space RL (group scales of the INT4 start, codes frozen).
+model: models/olmo1b_dpo
+gptq_dir: models/olmo1b_dpo_int4_rft
+arm: scales
+train_data: data/rft_olmo1b_gsm8k_n8.jsonl
+output_dir: runs/olmo1b/sft_scale_s0
+steps: 1000
+lr: 5e-4
+warmup_steps: 10
+micro_batch: 4
+grad_accum: 16
+max_length: 1536
+save_steps: 50
+seed: 0

@@ -1,0 +1,70 @@
+{
+ "bf16": {
+  "bs1": {
+   "tokens_per_s": 234.65981312741246,
+   "seconds": 2.181881904602051,
+   "gen_tokens": 512,
+   "peak_alloc_gb": 19.402832984924316
+  },
+  "bs16": {
+   "tokens_per_s": 3340.0752658058163,
+   "seconds": 2.45263934135437,
+   "gen_tokens": 8192,
+   "peak_alloc_gb": 19.531221389770508
+  },
+  "gpu_used_gb_after": 21.8114013671875,
+  "artifact_bytes": 3098973447,
+  "adapter_bytes": 0
+ },
+ "int4_base": {
+  "bs1": {
+   "tokens_per_s": 421.3786177027852,
+   "seconds": 1.2150592803955078,
+   "gen_tokens": 512,
+   "peak_alloc_gb": 19.47017002105713
+  },
+  "bs16": {
+   "tokens_per_s": 5717.001348064541,
+   "seconds": 1.4329190254211426,
+   "gen_tokens": 8192,
+   "peak_alloc_gb": 19.59855842590332
+  },
+  "gpu_used_gb_after": 21.8309326171875,
+  "artifact_bytes": 1161301492,
+  "adapter_bytes": 0
+ },
+ "int4_plus_lora_adapter": {
+  "bs1": {
+   "tokens_per_s": 296.9140404149058,
+   "seconds": 1.7244048118591309,
+   "gen_tokens": 512,
+   "peak_alloc_gb": 19.078109741210938
+  },
+  "bs16": {
+   "tokens_per_s": 4163.247353785421,
+   "seconds": 1.9676947593688965,
+   "gen_tokens": 8192,
+   "peak_alloc_gb": 19.20649814605713
+  },
+  "gpu_used_gb_after": 21.9910888671875,
+  "artifact_bytes": 1161301492,
+  "adapter_bytes": 85350238
+ },
+ "int4_learned_scales": {
+  "bs1": {
+   "tokens_per_s": 421.0381572289028,
+   "seconds": 1.2160418033599854,
+   "gen_tokens": 512,
+   "peak_alloc_gb": 19.47017002105713
+  },
+  "bs16": {
+   "tokens_per_s": 5719.576543032317,
+   "seconds": 1.4322738647460938,
+   "gen_tokens": 8192,
+   "peak_alloc_gb": 19.59855842590332
+  },
+  "gpu_used_gb_after": 21.83392333984375,
+  "artifact_bytes": 1161301604,
+  "adapter_bytes": 0
+ }
+}

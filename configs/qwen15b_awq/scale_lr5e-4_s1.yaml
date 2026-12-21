@@ -1,0 +1,22 @@
+# qwen15b_awq: GRPO, scale-space RL (group scales of the INT4 start, codes frozen).
+model: Qwen/Qwen2.5-1.5B-Instruct
+gptq_dir: models/q15b_inst_int4_rft_awq
+arm: scales
+train_data: data/filtered_train_B_full.jsonl
+dev_data: data/math_l35_dev.jsonl
+steps: 250
+lr: 5e-4
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 2
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.30
+dev_every: 25
+save_steps: 10
+seed: 1
+output_dir: runs/qwen15b_awq/scale_lr5e-4_s1

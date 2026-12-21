@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Served model (1.5B) & Tokens/s, batch 1 & Tokens/s, batch 16 & On disk \\
+\midrule
+16-bit model & 235 & 3340 & 3.10\,GB \\
+INT4 start & 421 & 5717 & 1.16\,GB \\
+INT4 start + LoRA adapter & 297 & 4163 & 1.16\,GB + 85\,MB \\
+Scale-space RL checkpoint & 421 & 5720 & 1.16\,GB \\
+\bottomrule
+\end{tabular}

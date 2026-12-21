@@ -1,0 +1,23 @@
+# olmo1b: GRPO, scale-space RL (group scales of the INT4 start, codes frozen). 60-step learning-rate pilot; the selected rate continues in the same folder.
+model: models/olmo1b_dpo
+gptq_dir: models/olmo1b_dpo_int4_rft
+arm: scales
+train_data: data/filtered_train_olmo1b_gsm8k.jsonl
+dev_data: data/gsm8k_dev.jsonl
+steps: 60
+lr: 3e-4
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 2
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.30
+cuda_mem_cap: 0.90
+dev_every: 20
+save_steps: 10
+seed: 0
+output_dir: runs/olmo1b/scale_lr3e-4_s0

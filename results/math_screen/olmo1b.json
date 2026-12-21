@@ -1,0 +1,91 @@
+{
+ "prediction": {
+  "written": "2026-10-31 23:47:18",
+  "model": "QR INT4 start of allenai/OLMo-2-0425-1B-DPO",
+  "max_tokens": 2048,
+  "dev_greedy": 6.7,
+  "dev_T1": 5.9,
+  "gap": 0.8,
+  "prediction": "no prediction",
+  "rule": "gap >= +2.0 -> learns; gap <= 0 -> does not learn; else no prediction (Qwen +11.2/+4.7/+2.8 learned, Gemma 1B -2.0 did not)",
+  "learns_means": "dev avg@4 T = 1 gains >= 2.0 points from step 0 to step 60"
+ },
+ "dev": {
+  "qr": [
+   6.7,
+   5.9
+  ],
+  "bf16": [
+   10.3,
+   6.1
+  ],
+  "instruct": [
+   17.0,
+   15.5
+  ]
+ },
+ "filter": {
+  "hist": {
+   "0": 3875,
+   "1": 717,
+   "4": 98,
+   "2": 292,
+   "5": 79,
+   "3": 142,
+   "7": 26,
+   "6": 41,
+   "8": 14
+  },
+  "zero_adv_rate": 0.735995457986374,
+  "kept": 1395,
+  "total": 5284
+ },
+ "pilot": {
+  "dev_T1": [
+   [
+    0,
+    6.3
+   ],
+   [
+    20,
+    6.0
+   ],
+   [
+    40,
+    6.1
+   ],
+   [
+    60,
+    6.4
+   ]
+  ],
+  "dev_greedy": [
+   [
+    0,
+    8.0
+   ],
+   [
+    20,
+    6.7
+   ],
+   [
+    40,
+    7.7
+   ],
+   [
+    60,
+    8.0
+   ]
+  ],
+  "gain_T1": 0.1,
+  "learns": false,
+  "reward_first10": 0.227,
+  "reward_last10": 0.2531,
+  "is_mean": 0.9306,
+  "len_first10": 600.7687,
+  "len_last10": 552.9816,
+  "entropy_first10": 0.5191,
+  "entropy_last10": 0.4519
+ },
+ "prediction_outcome": "no prediction"
+}

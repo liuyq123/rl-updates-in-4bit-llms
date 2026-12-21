@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Size of the update} & \multicolumn{3}{c}{Share of the gain kept} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-6}
+ & & past half & merged into the & rounded from the & \\
+Update of OLMo~2 1B & $|\Delta W|$ / spacing & the spacing & 4-bit model, rounded & 16-bit weights & GPTQ \\
+\midrule
+GRPO, 16-bit LoRA & \OpOursMeanBinMin{} to \OpOursMeanBinMax & 0.15 to 0.30\,\% & $-$0.01\pmsd{0.02} & 0.90\pmsd{0.08} & 1.13\pmsd{0.10} \\
+AI2's RLVR, all parameters & \OpMeanBin & \OpHalfBin & 0.03 & 0.88 & 1.06 \\
+\bottomrule
+\end{tabular}

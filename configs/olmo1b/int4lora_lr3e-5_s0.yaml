@@ -1,0 +1,25 @@
+# olmo1b: GRPO, INT4 LoRA (adapter over the frozen INT4 start).
+model: models/olmo1b_dpo
+gptq_dir: models/olmo1b_dpo_int4_rft
+arm: lora
+lora_r: 16
+lora_alpha: 32
+train_data: data/filtered_train_olmo1b_gsm8k.jsonl
+dev_data: data/gsm8k_dev.jsonl
+steps: 250
+lr: 3e-5
+warmup_steps: 10
+prompts_per_step: 32
+num_generations: 8
+micro_batch: 2
+max_prompt_length: 512
+max_completion_length: 1024
+temperature: 1.0
+loss_type: dapo
+scale_rewards: none
+vllm_gpu_mem: 0.30
+cuda_mem_cap: 0.90
+dev_every: 50
+save_steps: 10
+seed: 0
+output_dir: runs/olmo1b/int4lora_lr3e-5_s0

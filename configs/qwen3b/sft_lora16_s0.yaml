@@ -1,0 +1,13 @@
+# qwen3b: SFT, LoRA on the 16-bit model (the RL-then-GPTQ approach before GPTQ).
+model: Qwen/Qwen2.5-3B-Instruct
+arm: bf16_lora
+train_data: data/rft_3b_full_n8.jsonl
+output_dir: runs/qwen3b/sft_lora16_s0
+steps: 1000
+lr: 2e-4
+warmup_steps: 10
+micro_batch: 4
+grad_accum: 16
+max_length: 1536
+save_steps: 50
+seed: 0
